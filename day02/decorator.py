@@ -1,7 +1,9 @@
 import time
+from functools import wraps
 
 
 def timer(func):
+    @wraps(func)
     def wrapper(*args, **kwargs):
         start = time.perf_counter()
         try:
@@ -26,9 +28,11 @@ def error():
     raise ValueError("测试异常")
 
 
-print(add(3, 5))
+if __name__ == "__main__":
+    
+    print(add(3, 5))
 
-try:
-    error()
-except ValueError:
-    print("捕获异常")
+    try:
+        error()
+    except ValueError:
+        print("捕获异常")

@@ -1,4 +1,4 @@
-from decorator import timer
+from .decorator import timer
 
 
 class Message:
@@ -33,7 +33,7 @@ class Chat:
     def read_history(self, limit):
         g = self.iter_history()
 
-        for i in range(limit):
+        for _ in range(limit):
             try:
                 message = next(g)
                 message.show()
