@@ -1,0 +1,4 @@
+[
+    {"role": "user", "content": "你好"},
+    {"role": "admin", "content": "非法消息"}
+]

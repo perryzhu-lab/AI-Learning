@@ -1,4 +1,4 @@
-from .decorator import timer
+from time_decorator import timer
 
 
 class Message:

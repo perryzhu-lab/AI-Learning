@@ -1,0 +1,14 @@
+[
+    {
+        "role": "user",
+        "content": "你好"
+    },
+    {
+        "role": "assistant",
+        "content": "有什么可以帮助你的？"
+    },
+    {
+        "role": "user",
+        "content": "今天学习JSON"
+    
+]
