@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "帮我生成一份周报"
+    },
+    {
+        "role": "assistant",
+        "content": "AI已收到你的请求: 帮我生成一份周报"
+    },
+    {
+        "role": "user",
+        "content": "帮我生成一份周报"
+    },
+    {
+        "role": "assistant",
+        "content": "AI已收到你的请求: 帮我生成一份周报"
+    }
+]

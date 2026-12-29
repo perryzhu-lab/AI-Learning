@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "帮我写一封邮件"
+    },
+    {
+        "role": "user",
+        "content": "帮我写一封邮件"
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "帮我分析销售数据"
+    },
+    {
+        "role": "assistant",
+        "content": "AI已收到你的请求: 帮我分析销售数据"
+    },
+    {
+        "role": "user",
+        "content": "帮我分析销售数据"
+    },
+    {
+        "role": "assistant",
+        "content": "AI已收到你的请求: 帮我分析销售数据"
+    }
+]
