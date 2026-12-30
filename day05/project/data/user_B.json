@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "帮我翻译一段英文"
+    },
+    {
+        "role": "assistant",
+        "content": "AI已收到你的请求: 帮我翻译一段英文"
+    }
+]
